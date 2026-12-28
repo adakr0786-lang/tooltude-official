@@ -1,28 +1,16 @@
-🚀 Tooltude
+⭐ Help Tooltude Grow
 
-Free Online Tools for Everyone
 
-PDF · Image · Audio · Video · Developer Tools
+If you find Tooltude useful:
 
-No login required. Simple, useful online tools in one place.
 
----
+⭐ Star this repository.
 
-Explore Tooltude
+🔗 Share Tooltude with friends and developers.
 
-Category| Tools
-📄 PDF| PDF editing and conversion
-🖼️ Image| Image editing and compression
-🎵 Audio| Audio editing and conversion
-🎬 Video| Video editing and conversion
-💻 Developer| Online developer utilities
 
-🌐 Visit Our Website
+🌐 Visit our website and explore the free tools.
 
-"OPEN TOOLTUDE" (https://blackforest-all-in-one-free-online-editing-platfo.ai.studio/)
+Website: https://blackforest-all-in-one-free-online-editing-platfo.ai.studio/
 
-Free online tools, accessible from anywhere.
-
----
-
-Tooltude — Your Online Tools Platform.
+GitHub: https://github.com/adakr0786-lang/tooltude-official
